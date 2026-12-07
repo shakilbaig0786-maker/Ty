@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mirza Cloths — contemporary streetwear and everyday fashion.">
+  <title>Mirza Cloths | Streetwear</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-locked">
+<section class="auth-screen" id="authScreen" aria-labelledby="authTitle">
+  <div class="auth-card">
+    <a class="logo auth-logo" href="#">MIRZA <span>CLOTHS</span></a>
+    <p class="eyebrow">CUSTOMER ACCOUNT</p><h1 id="authTitle">Welcome to Mirza Cloths</h1>
+    
+    <form id="emailAuthForm" class="auth-form">
+      <label>Email address<input id="authEmail" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+      <label>Password<input id="authPassword" type="password" minlength="6" autocomplete="current-password" required placeholder="At least 6 characters"></label>
+      <button class="primary-button" id="emailSubmit" type="submit">Login</button>
+      <button class="auth-switch" id="emailModeToggle" type="button">New customer? Create account</button>
+    </form>
+<p class="auth-status" id="authStatus" role="status" aria-live="polite"></p>
+    <p class="auth-small">By creating an account, you agree to review the required customer policy shown after login.</p>
+  </div>
+</section>
+<section class="policy-gate" id="policyGate" hidden aria-labelledby="policyTitle">
+  <div class="policy-card">
+    <p class="eyebrow">REQUIRED BEFORE CONTINUING</p><h1 id="policyTitle">MIRZA CLOTHS CUSTOMER POLICY</h1>
+    <div class="policy-copy">
+      <h3>Customer-provided cloth</h3><p>Customers must provide their own cloth. Mirza Cloths does not supply cloth.</p>
+      <h3>Custom orders</h3><p>Please review and confirm the garment, design, size and measurements before production. Returns or exchanges are not accepted for change of mind or details supplied incorrectly by the customer, subject to applicable consumer rights.</p>
+      <h3>If we make a mistake</h3><p><strong>If Mirza Cloths makes a mistake or does not follow the details confirmed for the order, we will correct it at no additional cost.</strong></p>
+      <h3>Order confirmation</h3><p>Price, production time and delivery details will be confirmed with you before the order is accepted.</p>
+    </div>
+    <label class="policy-check"><input type="checkbox" id="policyAccept"> I have read and agree to the MIRZA CLOTHS customer policy.</label>
+    <button class="primary-button" id="acceptPolicy" type="button" disabled>Accept &amp; Continue</button>
+    <button class="auth-switch" id="signOutFromPolicy" type="button">Sign out</button>
+    <p class="auth-status" id="policyStatus" role="status"></p>
+  </div>
+</section>
+<header id="top" class="site-header">
+  <a class="logo" href="#">MIRZA <span>CLOTHS</span></a>
+  <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+    <a href="#top">Home</a><a href="#style-inspiration">Style Inspiration</a><a href="#customize">Customize</a><a href="#how-it-works">How It Works</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="header-actions">
+    <a class="header-contact" href="https://wa.me/918976138535" target="_blank" rel="noopener">Contact us</a>
+    <button class="menu-button" id="menuBtn" aria-label="Toggle navigation menu" aria-controls="mainNav" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-shade"></div>
+    <div class="hero-copy"><p class="eyebrow">NEW SEASON • NEW ENERGY</p><h1>Wear your<br>own story.</h1><a class="light-link" href="#customize">CUSTOMIZE YOUR CLOTHES ↗</a></div>
+  </section>
+
+
+
+  <section class="model-gallery" id="style-inspiration" aria-labelledby="modelsTitle">
+    <div class="section-heading"><p class="eyebrow">STYLE INSPIRATION</p><h2 id="modelsTitle">FIND YOUR LOOK</h2><p>Fashion-shoot inspiration for your custom outfit. Choose a look, then tell us how you want it made.</p></div>
+    <div class="model-grid model-editorial-grid">
+      <article class="model-card model-card-wide"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=1400&q=90" alt="Men’s jacket and streetwear product display" loading="lazy"><div class="model-caption"><span>01 / EVERYDAY</span><h3>Streetwear, Styled</h3><p>Relaxed layers and confident everyday fits.</p></div></article>
+      <article class="model-card"><img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=1000&q=90" alt="Men’s clothing collection on display" loading="lazy"><div class="model-caption"><span>02 / SMART CASUAL</span><h3>Clean &amp; Refined</h3><p>Sharp silhouettes with a modern finish.</p></div></article>
+      <article class="model-card"><img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1000&q=90" alt="Men’s outerwear product display" loading="lazy"><div class="model-caption"><span>03 / OUTERWEAR</span><h3>Layered Looks</h3><p>Make your jacket or hoodie the statement.</p></div></article>
+    </div>
+    <a class="gallery-cta" href="#customize">CUSTOMIZE A LOOK <span>↗</span></a>
+  </section>
+
+  <section class="customizer-section" id="customize">
+    <div class="section-heading"><p class="eyebrow">MADE YOUR WAY</p><h2>CUSTOMIZE YOUR CLOTHES</h2><p>Choose your garment, fit, color and personal design idea.</p></div>
+    <form class="customizer-form" id="customizerForm">
+      <label>Garment <span class="field-help">Start typing to search or choose a garment.</span><input id="customType" name="garment" list="garmentOptions" placeholder="Search garments…" autocomplete="off" required><datalist id="garmentOptions">
+        <option value="T-shirt"><option value="Polo T-shirt"><option value="Oversized T-shirt"><option value="Printed T-shirt"><option value="Shirt"><option value="Casual shirt"><option value="Formal shirt"><option value="Linen shirt"><option value="Kurta"><option value="Pathani suit"><option value="Hoodie"><option value="Zip-up hoodie"><option value="Sweatshirt"><option value="Jacket"><option value="Denim jacket"><option value="Bomber jacket"><option value="Leather jacket"><option value="Blazer"><option value="Coat"><option value="Waistcoat"><option value="Suit"><option value="Sherwani"><option value="Nehru jacket"><option value="Jeans"><option value="Trousers"><option value="Formal pants"><option value="Chinos"><option value="Cargo pants"><option value="Joggers"><option value="Track pants"><option value="Shorts"><option value="Track suit"><option value="Tracksuit top"><option value="Tracksuit bottom"><option value="Vest"><option value="Tank top"><option value="Thermal wear"><option value="Underwear"><option value="Traditional wear"><option value="Uniform"><option value="Other">
+      </datalist></label>
+      <label id="otherGarmentWrap" hidden>Describe your garment<input id="otherGarment" type="text" maxlength="100" placeholder="e.g. waistcoat, uniform, thobe"><span class="field-help">Tell us what type of clothing you want.</span></label>
+      <label>Size <span class="field-help">Start typing to search or choose a size.</span><input id="customSize" name="size" list="sizeOptions" placeholder="Search sizes…" autocomplete="off" required><datalist id="sizeOptions">
+        <option value="XXS"><option value="XS"><option value="S"><option value="M"><option value="L"><option value="XL"><option value="XXL"><option value="3XL"><option value="4XL"><option value="5XL"><option value="28"><option value="30"><option value="32"><option value="34"><option value="36"><option value="38"><option value="40"><option value="42"><option value="44"><option value="46"><option value="48"><option value="50"><option value="Custom size">
+      </datalist><span class="field-help">Includes standard, extended and waist sizes. For custom size, measurements can be confirmed on WhatsApp.</span></label>
+      <fieldset class="material-choice">
+        <legend>Cloth requirement</legend>
+        <p class="material-note">Customers must provide their own cloth. Mirza Cloths does not supply cloth.</p>
+      </fieldset>
+      <label>Color<input id="customColor" placeholder="e.g. black, navy, cream" required></label>
+      <label class="full-width">Design / customization<textarea id="customDesign" rows="4" placeholder="Describe print, embroidery, name, logo placement, or other details"></textarea></label>
+      <label>Reference image (optional)<input id="designImage" type="file" accept="image/*"><span class="field-help">Attach a design idea; it will open with your WhatsApp message if supported.</span></label>
+      <div class="live-preview" aria-live="polite"><span class="preview-swatch" id="previewSwatch"></span><div><strong id="previewTitle">Your custom garment</strong><p id="previewDetails">Choose a garment, size and color to preview your selections.</p></div></div>
+      <label>Quantity<input id="customQuantity" type="number" min="1" value="1" required></label>
+      <button class="primary-button" type="submit">Send customization request on WhatsApp</button>
+      <p class="form-message" id="customMessage" aria-live="polite">This sends an inquiry only. Price and availability will be confirmed by Mirza Cloths.</p>
+    </form>
+  </section>
+  <section class="statement" id="how-it-works"><p>YOUR IDEA. YOUR FIT.</p><h2>Tell us what you want.<br>We’ll help make it yours.</h2><p>Choose details above and send your request to our team.</p></section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <a class="logo" href="#">MIRZA <span>CLOTHS</span></a>
+  <div class="footer-links"><a href="#customize">Customize</a><a href="mailto:mirzacloths.company@gmail.com">Contact</a><a href="#privacy">Privacy Policy</a><a href="#shipping">Shipping &amp; Returns</a></div>
+  <p>89761 38535 · 86556 34685</p>
+  <p><a href="mailto:mirzacloths.company@gmail.com">mirzacloths.company@gmail.com</a></p>
+  <small>© <span id="year"></span> Mirza Cloths. All rights reserved.</small>
+  <div class="policy-notes" id="privacy"><h3>Privacy Policy</h3><p>Demo storefront: do not submit sensitive personal information. A production privacy policy must describe the data collected, its use, retention, and customer rights.</p></div>
+  <div class="policy-notes" id="shipping"><h3>Shipping &amp; Returns</h3><p>Shipping timelines and charges will be confirmed before the order is accepted. For custom orders, if Mirza Cloths makes a mistake against the details confirmed with the customer, we will correct it at no additional cost. Other return or exchange requests are handled in accordance with applicable consumer law.</p></div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918976138535" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">✆</a>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
